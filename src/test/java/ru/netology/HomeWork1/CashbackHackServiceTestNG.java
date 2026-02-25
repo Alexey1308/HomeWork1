@@ -1,7 +1,7 @@
 package ru.netology.HomeWork1;
 
-import org.junit.jupiter.api.Assertions;
-import org.junit.jupiter.api.Test;
+import org.testng.Assert;
+import org.testng.annotations.Test;
 
 public class CashbackHackServiceTestNG {
 
@@ -12,16 +12,15 @@ public class CashbackHackServiceTestNG {
         int amount = 900;
         int expected = 100;
         int actual = service.remain(amount);
-
-        Assertions.assertEquals(actual, expected);
+        Assert.assertEquals(actual, expected);
     }
 
     @Test
-    public void shouldReturn0WhenAmount1000() {
+    public void sholdReturn0WhenAmount1000() {
         int amount = 1000;
         int expected = 0;
         int actual = service.remain(amount);
-        Assertions.assertEquals(actual, expected);
+        Assert.assertEquals(actual, expected);
     }
 
     @Test
@@ -29,7 +28,7 @@ public class CashbackHackServiceTestNG {
         int amount = 1500;
         int expected = 500;
         int actual = service.remain(amount);
-        Assertions.assertEquals(actual, expected);
+        Assert.assertEquals(actual, expected);
     }
 
 }
